@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macrolib_test",
+  "source_file": "macrolib-test.sas",
+  "source_blob_sha": "6c6a4484c2531066d8b24460f2fbabd97a0253c1",
+  "source_commit": "852b0ee2b1d590d849c37b5803742cf943e5d430",
+  "notes": "Their 3-line DATA step copying sashelp.cars to WORK.TEST, byte-identical; no edits."
+}
